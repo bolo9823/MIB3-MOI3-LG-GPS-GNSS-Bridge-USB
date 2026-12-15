@@ -1,0 +1,7 @@
+#!/bin/sh
+# MOI3 GNSS USB Bridge 1.0.0 - install (free software, MIT License)
+USB_ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd) || exit 0
+export PYTHONDONTWRITEBYTECODE=1
+/usr/bin/python2.7 -B "$USB_ROOT/gnss-bridge/bridge.py" install "$USB_ROOT" >"$USB_ROOT/GNSS-BRIDGE-install.log" 2>&1
+sync
+exit 0
